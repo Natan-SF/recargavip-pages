@@ -75,11 +75,11 @@ footer a{color:inherit;}
   <h2>1. Dados que coletamos</h2>
   <p>Coletamos apenas os dados necessários para oferecer o serviço:</p>
   <ul>
-    <li><strong>Dados de cadastro:</strong> nome, e-mail, telefone e senha (armazenada de forma protegida), informados por você ao criar a conta no aplicativo.</li>
+    <li><strong>Dados de cadastro:</strong> apenas dados de contato, como o seu e-mail, informados por você ao criar a conta no aplicativo e usados para identificar a sua conta e falar com você.</li>
     <li><strong>Dados de uso das recargas:</strong> eletroposto utilizado, data, horário, duração e energia consumida em cada sessão, além do histórico de recargas da sua conta.</li>
     <li><strong>Localização:</strong> somente quando você concede a permissão no aparelho, usamos a localização para mostrar os eletropostos mais próximos. Você pode negar ou revogar essa permissão a qualquer momento nas configurações do Android; o aplicativo continua funcionando, mas sem esse recurso.</li>
-    <li><strong>Dados de pagamento:</strong> os pagamentos são processados por um provedor de pagamentos parceiro. A RecargaVip não armazena os dados completos do seu cartão; recebemos apenas a confirmação e as informações necessárias para registrar a transação.</li>
-    <li><strong>Dados técnicos:</strong> modelo do aparelho, versão do sistema e do aplicativo, e registros de erro, usados para manter o aplicativo funcionando e corrigir falhas.</li>
+    <li><strong>Dados de pagamento:</strong> os pagamentos são processados pela <strong>Stripe</strong>. Os dados do cartão são informados diretamente à Stripe e não são armazenados pela RecargaVip; recebemos apenas a confirmação e as informações necessárias para registrar a transação. O tratamento feito pela Stripe segue a <a href="https://stripe.com/br/privacy" target="_blank" rel="noopener">Política de Privacidade da Stripe</a>.</li>
+    <li><strong>Sem rastreamento:</strong> o aplicativo não utiliza ferramentas de análise (analytics), de publicidade ou de rastreamento de terceiros, como Firebase ou Google Analytics.</li>
     <li><strong>Contato pelo site:</strong> o formulário de parceria do site não envia dados para nossos servidores. Ele apenas abre o seu programa de e-mail com uma mensagem para recarga@vip.br, e os dados que você decidir enviar chegam até nós por e-mail.</li>
   </ul>
 
@@ -97,7 +97,7 @@ footer a{color:inherit;}
   <h2>3. Compartilhamento</h2>
   <p>Não vendemos nem alugamos dados pessoais. Compartilhamos dados somente quando necessário para prestar o serviço:</p>
   <ul>
-    <li>com o provedor de pagamentos, para processar as cobranças;</li>
+    <li>com a Stripe, provedora de pagamentos, para processar as cobranças;</li>
     <li>com provedores de infraestrutura e hospedagem que operam os sistemas do aplicativo, sob obrigação de confidencialidade;</li>
     <li>com parceiros onde ficam os eletropostos, apenas as informações necessárias à operação da recarga;</li>
     <li>com autoridades públicas, quando exigido por lei ou ordem judicial.</li>
@@ -110,7 +110,7 @@ footer a{color:inherit;}
   <p>Nos termos do art. 18 da LGPD, você pode solicitar a qualquer momento: confirmação de que tratamos seus dados; acesso; correção de dados incompletos ou desatualizados; anonimização, bloqueio ou eliminação de dados desnecessários; portabilidade; informação sobre compartilhamentos; e revogação do consentimento. Basta escrever para <a href="mailto:recarga@vip.br">recarga@vip.br</a>. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</p>
 
   <h2 id="exclusao">6. Exclusão de conta e de dados</h2>
-  <p>Para excluir a sua conta e os dados associados, envie um e-mail para <a href="mailto:recarga@vip.br?subject=Exclus%C3%A3o%20de%20conta%20RecargaVip">recarga@vip.br</a> com o assunto <strong>"Exclusão de conta RecargaVip"</strong>, a partir do e-mail cadastrado. Confirmaremos o pedido e concluiremos a exclusão em até 15 dias. Os dados de cadastro, localização e uso são apagados; registros de transações financeiras são mantidos apenas pelo prazo exigido pela legislação fiscal e, depois, eliminados.</p>
+  <p>Para excluir a sua conta e os dados associados, envie um e-mail para <a href="mailto:recarga@vip.br?subject=Exclus%C3%A3o%20de%20conta%20RecargaVip">recarga@vip.br</a> com o assunto <strong>"Exclusão de conta RecargaVip"</strong>, a partir do e-mail cadastrado. Confirmaremos o pedido e concluiremos a exclusão em até 15 dias. Os dados de cadastro e o histórico de uso são apagados; registros de transações financeiras são mantidos apenas pelo prazo exigido pela legislação fiscal e, depois, eliminados.</p>
 
   <h2>7. Crianças e adolescentes</h2>
   <p>O aplicativo é destinado a maiores de 18 anos e não coleta intencionalmente dados de crianças ou adolescentes.</p>
